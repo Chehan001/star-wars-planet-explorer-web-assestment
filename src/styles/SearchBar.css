@@ -1,0 +1,32 @@
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 520px;
+}
+
+.search-bar input[type="search"] {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  width: 100%;
+  min-width: 120px;
+}
+
+.search-button {
+  padding: 12px 20px;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  background: #0f2654;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.search-button:hover {
+  background: #112c6a;
+}
+
